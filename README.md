@@ -1,4 +1,4 @@
-# CA Certificate
+# <img src="assets/ca-certificate.png" width="72" height="72" alt=""> CA Certificate
 
 [![Platform: Windows x64](https://img.shields.io/badge/platform-Windows%20x64-blue.svg?style=flat-square)](https://github.com/infycat/CA-Certificate/releases/latest)
 [![Latest release](https://img.shields.io/github/v/release/infycat/CA-Certificate?style=flat-square)](https://github.com/infycat/CA-Certificate/releases)
